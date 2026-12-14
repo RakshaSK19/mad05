@@ -7,7 +7,9 @@ kotlin+java
 │   └── Welcome
 ├── com.example.signup (androidTest)
 ├── com.example.signup (test)
+
 java (generated)
+
 res
 ├── drawable
 ├── layout
